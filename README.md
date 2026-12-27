@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/pruefsumme/widemelon/actions/workflows/ci.yml"><img src="https://github.com/pruefsumme/widemelon/actions/workflows/ci.yml/badge.svg" alt="CI status"></a>
-  <a href="https://github.com/joseph22310/widemelon/releases/latest"><img src="https://img.shields.io/github/v/release/joseph22310/widemelon?display_name=tag" alt="Latest release"></a>
+  <a href="https://github.com/joseph22310/widemelon-rewind/releases/latest"><img src="https://img.shields.io/github/v/release/joseph22310/widemelon-rewind?display_name=tag" alt="Latest release"></a>
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-5b7fa3" alt="Windows, macOS, and Linux">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0--or--later-blue.svg" alt="GPL-3.0-or-later"></a>
 </p>
@@ -31,7 +31,7 @@ December 2026. The main changes:
 - **Hotkeys like Ctrl+Z work when held:** they stop as soon as you let go,
   whichever key comes up first.
 
-**[Download for Windows](https://github.com/joseph22310/widemelon/releases/latest)**:
+**[Download for Windows](https://github.com/joseph22310/widemelon-rewind/releases/latest)**:
 a single `.exe`, nothing to install.
 
 ## About WideMelon
@@ -62,7 +62,7 @@ scan the QR code and play from your phone's browser.
 ## Download
 
 For Windows, download the version with the changes above from
-[this fork's Releases page](https://github.com/joseph22310/widemelon/releases/latest).
+[this fork's Releases page](https://github.com/joseph22310/widemelon-rewind/releases/latest).
 
 The macOS and Linux downloads below are the
 [original WideMelon](https://github.com/pruefsumme/widemelon/releases/latest),

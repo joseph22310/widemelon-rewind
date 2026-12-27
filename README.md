@@ -10,10 +10,31 @@
 
 <p align="center">
   <a href="https://github.com/pruefsumme/widemelon/actions/workflows/ci.yml"><img src="https://github.com/pruefsumme/widemelon/actions/workflows/ci.yml/badge.svg" alt="CI status"></a>
-  <a href="https://github.com/pruefsumme/widemelon/releases/latest"><img src="https://img.shields.io/github/v/release/pruefsumme/widemelon?display_name=tag" alt="Latest release"></a>
+  <a href="https://github.com/joseph22310/widemelon/releases/latest"><img src="https://img.shields.io/github/v/release/joseph22310/widemelon?display_name=tag" alt="Latest release"></a>
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-5b7fa3" alt="Windows, macOS, and Linux">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0--or--later-blue.svg" alt="GPL-3.0-or-later"></a>
 </p>
+
+## What's new in this fork
+
+This is a modified version of
+[WideMelon 1.0.4](https://github.com/pruefsumme/widemelon), changed in
+December 2026. The main changes:
+
+- **Rewind:** hold a key to play the game backwards, and let go to continue from
+  there. Go back up to 1 hour at 1x to 16x speed, or jump back 1 second at a
+  time. It is off by default, see [how to set it up](#rewind).
+- **Long rewind history in less memory:** compression, frame skip, and a memory
+  limit you can set.
+- **Clean sound in fast forward and slow motion:** no more clicking and
+  stuttering, and music and voices keep their normal pitch.
+- **Hotkeys like Ctrl+Z work when held:** they stop as soon as you let go,
+  whichever key comes up first.
+
+**[Download for Windows](https://github.com/joseph22310/widemelon/releases/latest)**:
+a single `.exe`, nothing to install.
+
+## About WideMelon
 
 WideMelon is a DS emulator built from melonDS that gives supported
 games a genuinely wider 3D view. It reveals more of the game world at the
@@ -40,8 +61,12 @@ scan the QR code and play from your phone's browser.
 
 ## Download
 
-Download the latest build from the
-[WideMelon Releases page](https://github.com/pruefsumme/widemelon/releases/latest).
+For Windows, download the version with the changes above from
+[this fork's Releases page](https://github.com/joseph22310/widemelon/releases/latest).
+
+The macOS and Linux downloads below are the
+[original WideMelon](https://github.com/pruefsumme/widemelon/releases/latest),
+without the changes above. To get them there, [build from source](#build-from-source).
 
 | Platform | Download |
 | --- | --- |
@@ -49,7 +74,7 @@ Download the latest build from the
 | macOS | Download the Apple Silicon or Intel `.dmg`, then drag WideMelon to Applications. |
 | Linux | Install the x86_64 or ARM64 Debian package or AppImage, or choose an AUR package below. |
 
-Development builds from the newest commit are available from the
+Development builds of the original WideMelon are available from its
 [Release workflow](https://github.com/pruefsumme/widemelon/actions/workflows/release.yml).
 
 ### Linux
